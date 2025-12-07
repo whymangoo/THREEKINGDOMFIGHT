@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>삼국지 땅따먹기 - 단순 뼈대</title>
+    <style>
+        /* 기본 스타일 */
+        body { font-family: 'Malgun Gothic', sans-serif; text-align: center; background-color: #f0f0e0; margin: 0; }
+        h1 { color: #a00; margin-bottom: 5px; }
+        
+        /* 게임 컨테이너 */
+        #game-container {
+            width: 900px;
+            height: 550px;
+            margin: 20px auto;
+            border: 5px solid #333;
+            background-color: #e8e8e8;
+            position: relative; /* 성 위치 지정을 위해 필수 */
+        }
+        
+        /* 성(도시) 스타일 */
+        .province {
+            position: absolute;
+            width: 80px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #000;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+            color: white;
+            transition: transform 0.1s;
+        }
+
+        .province:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+
+        /* 위, 촉, 오 세력 색상 */
+        .wei { background-color: #007bff; /* 파란색 (위) */ }
+        .shu { background-color: #00aa00; /* 녹색 (촉) */ }
+        .wu { background-color: #cc0000; /* 빨간색 (오) */ }
+
+        /* 정보 표시 영역 */
+        #info-box {
+            width: 900px;
+            margin: 10px auto;
+            padding
